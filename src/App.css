@@ -1,0 +1,132 @@
+body {
+  font-family: "Open Sans", sans-serif;
+  background-color: #f9fafb;
+  color: #222;
+  margin: 0;
+  display: flex;
+  justify-content: center; /* horizontal centering */
+  min-height: 100vh; /* keep body at least full height */
+}
+
+.App {
+  width: 100%;
+  max-width: 900px;
+  margin: 0; /* handled by body flex centering */
+  padding: 2rem;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+main {
+  background: #fff;
+  padding: 1.5rem;
+  margin-bottom: 2rem;
+  border-radius: 6px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+label {
+  display: flex;
+  flex-direction: column;
+  font-size: 0.9rem;
+}
+
+input,
+textarea {
+  padding: 0.5rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 1rem;
+}
+
+.date-fields {
+  display: flex;
+  gap: 1rem;
+}
+
+.btn {
+  padding: 0.6rem 1rem;
+  border: none;
+  border-radius: 4px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.btn-submit {
+  background-color: #2563eb;
+  color: white;
+}
+
+.btn-edit {
+  background-color: #10b981;
+  color: white;
+}
+
+.btn:hover {
+  opacity: 0.9;
+}
+
+.global-buttons {
+  text-align: center;
+  margin-top: 1rem;
+}
+
+.summary {
+  background: #eef2f7;
+  padding: 1.5rem;
+  border-radius: 6px;
+  margin-top: 2rem;
+}
+
+/* Modal/backdrop styles for summary modal */
+.modal-backdrop {
+  position: fixed;
+  inset: 0; /* top:0; right:0; bottom:0; left:0 */
+  background: rgba(0, 0, 0, 0.45);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  padding: 1rem;
+}
+
+.summary.modal {
+  background: #fff; /* white modal background */
+  max-width: 720px;
+  width: 100%;
+  padding: 1.5rem 1.75rem;
+  border-radius: 8px;
+  box-shadow: 0 10px 30px rgba(2, 6, 23, 0.3);
+  position: relative;
+  max-height: 85vh;
+  overflow: auto;
+}
+
+.modal-close {
+  position: absolute;
+  top: 0.5rem;
+  right: 0.5rem;
+  background: transparent;
+  border: none;
+  font-size: 1.5rem;
+  line-height: 1;
+  cursor: pointer;
+}
+
+/* Make sure layered buttons inside the global-buttons look good when adjacent */
+.global-buttons .btn + .btn {
+  margin-left: 0.5rem;
+}
+
+.summary.modal h2 {
+  text-align: center;
+}
